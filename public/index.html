@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Atividades</title>
+
+</head>
+    <link rel="stylesheet" href="../public/css.css">
+    <script src="../public/js.js"></script>
+<body>
+
+    <h1>Agenda de Atividades</h1>
+
+    <form id="formAtividade">
+
+        <input type="hidden" id="id">
+
+        <label>Título</label>
+        <input type="text" id="titulo">
+
+        <label>Descrição</label>
+        <textarea id="descricao"></textarea>
+
+        <label>Data</label>
+        <input type="date" id="data">
+
+        <label>Horário</label>
+        <input type="time" id="horario">
+
+        <label>Prioridade</label>
+        <select id="prioridade">
+            <option value="Baixa">Baixa</option>
+            <option value="Média">Média</option>
+            <option value="Alta">Alta</option>
+        </select>
+
+        <label>Status</label>
+        <select id="status">
+            <option value="Pendente">Pendente</option>
+            <option value="Em andamento">Em andamento</option>
+            <option value="Concluída">Concluída</option>
+        </select>
+
+        <div class="botoes">
+            <button type="submit">Salvar</button>
+            <button type="button" id="btnLimpar">Limpar</button>
+        </div>
+
+    </form>
+
+    <h2>Atividades cadastradas</h2>
+
+    <div id="listaAtividades"></div>
+
+</body>
+
+</html>
